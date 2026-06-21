@@ -72,6 +72,7 @@
 | [Runway](https://runwayml.com) | Free / $35/mo | 8.5 | Professional AI video suite with Gen-4 model |
 | [CapCut](https://capcut.com) | Free / ¥79/mo | 8.6 | ByteDance's video editor, AI caption + digital human |
 | [Kling](https://kling.kuaishou.com) | Free | 8.2 | Kuaishou's AI video generator, great Chinese support |
+| [ImagineClip](https://imagineclip.com) | Freemium | 8.1 | AI video generator for avatar clips, stylized scenes, and social-ready videos |
 
 [→ Full reviews & comparisons](https://aidh.cloud/categories/ai-video)
 
