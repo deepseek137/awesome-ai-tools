@@ -83,6 +83,7 @@
 | [秘塔AI](https://metaso.cn) | Free | 8.3 | Chinese AI search, excellent academic search |
 | [Phind](https://phind.com) | Free / $20/mo | 8.6 | Developer-focused AI search with code examples |
 | [Consensus](https://consensus.app) | Free / $12/mo | 8.5 | AI academic search across 200M+ papers |
+| [ReMynd](https://remyndai.com) | Freemium | - | Local photographic memory for your Mac and your AI agents. |
 
 [→ Full reviews & comparisons](https://aidh.cloud/categories/ai-search)
 
